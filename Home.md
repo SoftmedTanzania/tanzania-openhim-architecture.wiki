@@ -1,1 +1,1 @@
-Welcome to the tanzania Openhim implementation Architecture
+New storage place for Tanzania's OpenHIM implementation Documentation.
