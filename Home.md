@@ -1,1 +1,1 @@
-New storage place for Tanzania's OpenHIM implementation Documentation.
+Welcome to the storage place for Tanzania's OpenHIM implementation Documentation.
